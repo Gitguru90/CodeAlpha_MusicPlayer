@@ -29,6 +29,9 @@ CodeAlpha_MusicPlayer/
 │── songs/
 │── README.md
 
+## Live Demo 
+https://gitguru90.github.io/CodeAlpha_MusicPlayer/
+
 ## Learning Outcomes
 
 - Audio API usage
